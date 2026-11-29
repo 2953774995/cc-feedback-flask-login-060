@@ -1,13 +1,7 @@
-.idea/
-.vscode/
+.venv/
 __pycache__/
 *.pyc
-.pytest_cache/
-.ruff_cache/
-.tox/
-.coverage
-.coverage.*
-htmlcov/
-docs/_build/
+evidence/
 dist/
-venv/
+build/
+*.egg-info/
